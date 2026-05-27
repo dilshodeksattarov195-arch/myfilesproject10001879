@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricssetch",
+        "uuid": 12634396,
+        "checksum": "rl8uhu"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
